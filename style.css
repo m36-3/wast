@@ -1,0 +1,80 @@
+body { margin: 0; font-family: 'Cairo', sans-serif; background-color: #f8f9fa; color: #333; }
+
+header { background: #1A365D; color: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; }
+.logo-section { display: flex; align-items: center; gap: 10px; font-weight: bold; font-size: 1.2rem; }
+.logo-placeholder { width: 40px; height: 40px; background: #D4AF37; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; }
+
+.welcome-section { text-align: center; padding: 40px 20px; background: white; border-bottom: 2px solid #D4AF37; }
+
+.search-container { text-align: center; margin-top: -25px; }
+.search-container input { width: 50%; padding: 15px; border-radius: 30px; border: none; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+
+.articles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; padding: 40px 5%; }
+.article-card { background: white; padding: 20px; border-radius: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); transition: 0.3s; }
+.article-card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+button { padding: 10px 20px; cursor: pointer; border-radius: 5px; border: none; font-weight: 600; }
+.btn-publish { background: #D4AF37; color: #1A365D; }
+/* تحسين البطاقات */
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+    padding: 40px 5%;
+}
+
+.article-card {
+    background: var(--card-bg, #fff);
+    padding: 25px;
+    border-radius: 15px;
+    border-top: 5px solid #D4AF37; /* لمسة ذهبية أكاديمية */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.article-card h3 { color: #1A365D; margin: 10px 0; }
+
+/* زر عرض بروفايل الأستاذ */
+.author-link {
+    color: #555;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* حل مشكلة الوضع الليلي: ضمان بقاء النص واضحاً */
+body.dark-mode { background-color: #121212; color: #ffffff !important; }
+body.dark-mode .article-card { background-color: #1e1e1e; color: #ffffff; }
+body.dark-mode .article-card h3 { color: #D4AF37; }
+body.dark-mode .author-link { color: #aaa; }
+.badge {
+    background: #eef2f7;
+    color: #1A365D;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+/* تصميم الإشعار */
+#toast {
+    visibility: hidden;
+    min-width: 250px;
+    background-color: #1A365D; /* لون أكاديمي */
+    color: #fff;
+    text-align: center;
+    border-radius: 8px;
+    padding: 16px;
+    position: fixed;
+    z-index: 1;
+    left: 30px;
+    bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    font-size: 1rem;
+    transition: visibility 0s, opacity 0.5s linear;
+}
+
+#toast.show {
+    visibility: visible;
+    opacity: 1;
+}

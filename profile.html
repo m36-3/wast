@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الملف الشخصي - منصة واسط الأكاديمية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">منصة واسط الأكاديمية</a>
+        <div class="nav-actions">
+            <button id="themeToggle">الوضع الليلي</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="profile-header">
+            <img src="" alt="صورة الأستاذ" class="profile-pic" id="authorPic">
+            <div class="profile-info">
+                <h1 class="profile-name" id="authorName">جارٍ التحميل...</h1>
+                <p class="profile-title" id="authorTitle">أستاذ دكتور في كلية الإدارة والاقتصاد</p>
+                <p class="profile-bio" id="authorBio">
+                    متخصص في مجالات الإدارة والاقتصاد. يتم عرض أبحاث هذا الباحث هنا.
+                </p>
+                <div class="academic-links">
+                    <a href="#" id="scholarLink" target="_blank">Google Scholar</a>
+                    <a href="#" id="orcidLink" target="_blank">ORCID</a>
+                    <a href="#" id="researchLink" target="_blank">ResearchGate</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title" id="articlesCount">المقالات المنشورة</h2>
+            <div class="articles-grid" id="authorArticles"></div>
+        </section>
+    </main>
+
+    <script src="profile.js"></script>
+</body>
+</html>
